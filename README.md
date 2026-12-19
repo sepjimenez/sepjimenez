@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-<img alt="GitHub achievements" src="https://raw.githubusercontent.com/sepjimenez/sepjimenez/readme-studio/trophies-dark.svg" width="100%">
+<img alt="GitHub achievements" src="https://raw.githubusercontent.com/sepjimenez/sepjimenez/readme-studio/trophies-dark.svg" width="50%">
 </p>
 
 <p align="left">
